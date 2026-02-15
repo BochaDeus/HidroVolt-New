@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidrovolt Soluciones | Servicios Integrales - Electricidad, Hidráulica y Bomberos - Maldonado</title>
+    <meta name="description" content="Servicios profesionales de electricidad, bombas hidráulicas y habilitación de bomberos en Maldonado, Uruguay. Técnicos especializados y certificados.">
+    
+    <!-- Meta tags para redes sociales -->
+    <meta property="og:title" content="Hidrovolt Soluciones | Servicios Integrales - Maldonado">
+    <meta property="og:description" content="Electricidad, Bombas Hidráulicas y Habilitación de Bomberos. Técnicos certificados en Maldonado, Uruguay.">
+    <meta property="og:image" content="Logo_FINAL.png">
+    <meta property="og:type" content="website">
+    
+    <style>
+        :root {
+            --azul-principal: #1a5490;
+            --azul-oscuro: #0d3a66;
+            --rojo-accion: #d9534f;
+            --rojo-hover: #b52b27;
+            --gris-texto: #555;
+            --gris-claro: #f8f9fa;
+            --blanco: #ffffff;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+        
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            color: var(--gris-texto); 
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* HEADER */
+        header { 
+            background: var(--blanco); 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-container img {
+            height: 110px;
+            width: auto;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text .empresa {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--azul-principal);
+            line-height: 1.2;
+        }
+
+        .logo-text .tagline {
+            font-size: 1rem;
+            color: var(--gris-texto);
+            font-style: italic;
+        }
+
+        nav { 
+            display: flex; 
+            gap: 35px; 
+            align-items: center; 
+        }
+
+        nav a { 
+            text-decoration: none; 
+            color: var(--gris-texto); 
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--azul-principal);
+            transition: width 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--azul-principal);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .menu-toggle span {
+            width: 28px;
+            height: 3px;
+            background: var(--azul-principal);
+            transition: 0.3s;
+            border-radius: 2px;
+        }
+
+        /* HERO */
+        .hero { 
+            background: linear-gradient(rgba(26, 84, 144, 0.75), rgba(13, 58, 102, 0.85)), 
+                        url('FONDO_WEB.jpg');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 75vh; 
+            color: var(--blanco); 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 80px 20px;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+        
+        .hero h2 { 
+            font-size: 2rem; 
+            font-weight: 300;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+
+        .hero .descripcion {
+            font-size: 1.15rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            font-weight: 400;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* CERTIFICACIONES BANNER */
+        .certificaciones-banner {
+            background: var(--blanco);
+            padding: 50px 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .cert-banner-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .cert-banner-container h3 {
+            font-size: 1.8rem;
+            color: var(--azul-principal);
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+
+        .certificaciones-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            align-items: center;
+            justify-items: center;
+        }
+
+        .cert-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s;
+        }
+
+        .cert-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .cert-item img {
+            max-width: 100%;
+            height: auto;
+            max-height: 160px;
+            object-fit: contain;
+        }
+
+        /* BOTONES */
+        .btn { 
+            padding: 16px 40px; 
+            border: none; 
+            border-radius: 5px; 
+            font-weight: 600; 
+            text-decoration: none; 
+            transition: all 0.3s; 
+            cursor: pointer;
+            display: inline-block;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-rojo { 
+            background: var(--rojo-accion); 
+            color: var(--blanco);
+            box-shadow: 0 4px 15px rgba(217, 83, 79, 0.3);
+        }
+        
+        .btn-rojo:hover { 
+            background: var(--rojo-hover); 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(217, 83, 79, 0.5);
+        }
+
+        .btn-azul {
+            background: var(--azul-principal);
+            color: var(--blanco);
+            box-shadow: 0 4px 15px rgba(26, 84, 144, 0.3);
+        }
+
+        .btn-azul:hover {
+            background: var(--azul-oscuro);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(26, 84, 144, 0.5);
+        }
+
+        /* SECCIONES GENERALES */
+        .seccion {
+            padding: 80px 20px;
+        }
+
+        .seccion-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .seccion-titulo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .seccion-titulo h2 {
+            font-size: 2.5rem;
+            color: var(--azul-principal);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .seccion-titulo p {
+            font-size: 1.15rem;
+            color: var(--gris-texto);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* SERVICIOS */
+        .servicios { 
+            background: var(--gris-claro);
+        }
+
+        .grid-servicios { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); 
+            gap: 35px; 
+            margin-top: 60px; 
+        }
+        
+        .card-servicio { 
+            background: var(--blanco); 
+            padding: 40px 35px; 
+            border-radius: 8px; 
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08); 
+            transition: all 0.3s;
+            border-top: 4px solid var(--azul-principal);
+        }
+
+        .card-servicio:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card-servicio .icono {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .card-servicio h3 { 
+            color: var(--azul-principal); 
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .card-servicio .intro {
+            color: var(--gris-texto);
+            margin-bottom: 20px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .card-servicio ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card-servicio ul li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 12px;
+            color: var(--gris-texto);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .card-servicio ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--azul-principal);
+            font-weight: bold;
+        }
+
+        /* PROCESO BOMBEROS */
+        .proceso-bomberos {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 2px solid var(--gris-claro);
+        }
+
+        .proceso-bomberos h4 {
+            color: var(--azul-principal);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .pasos {
+            display: grid;
+            gap: 12px;
+        }
+
+        .paso {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .paso-numero {
+            background: var(--azul-principal);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        .paso-texto {
+            flex: 1;
+        }
+
+        .paso-texto strong {
+            display: block;
+            color: var(--azul-principal);
+            margin-bottom: 3px;
+            font-size: 0.95rem;
+        }
+
+        .paso-texto p {
+            font-size: 0.85rem;
+            color: var(--gris-texto);
+            line-height: 1.5;
+        }
+
+        /* SOBRE NOSOTROS */
+        .nosotros {
+            background: var(--blanco);
+        }
+
+        .nosotros-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .nosotros-texto h3 {
+            font-size: 2rem;
+            color: var(--azul-principal);
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .nosotros-texto p {
+            margin-bottom: 20px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .pilares {
+            margin-top: 30px;
+        }
+
+        .pilar {
+            margin-bottom: 20px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .pilar::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--azul-principal);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .pilar strong {
+            color: var(--azul-principal);
+            font-size: 1.1rem;
+        }
+
+        /* CONTACTO */
+        .contacto {
+            background: var(--gris-claro);
+        }
+
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            margin-top: 50px;
+            align-items: start;
+        }
+
+        .info-contacto h3 {
+            font-size: 1.8rem;
+            color: var(--azul-principal);
+            margin-bottom: 35px;
+            font-weight: 700;
+        }
+
+        .contacto-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: var(--blanco);
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .contacto-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contacto-item .icono {
+            font-size: 2rem;
+            color: var(--azul-principal);
+            min-width: 40px;
+        }
+
+        .contacto-item .info strong {
+            display: block;
+            color: var(--azul-principal);
+            margin-bottom: 5px;
+            font-size: 1.05rem;
+        }
+
+        .contacto-item a {
+            color: var(--gris-texto);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contacto-item a:hover {
+            color: var(--azul-principal);
+        }
+
+        .btn-llamar {
+            background: #28a745;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn-llamar:hover {
+            background: #218838;
+            transform: translateY(-2px);
+        }
+
+        .formulario {
+            background: var(--blanco);
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .formulario h3 {
+            color: var(--azul-principal);
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--gris-texto);
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--azul-principal);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .formulario .btn {
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        /* BOTÓN FLOTANTE WHATSAPP */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: var(--blanco);
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.15);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-float::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #25D366;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0; }
+        }
+
+        /* FOOTER */
+        footer { 
+            background: #2c3e50;
+            color: var(--blanco); 
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 25px;
+            color: var(--blanco);
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .footer-section p {
+            line-height: 1.9;
+            color: #bdc3c7;
+            margin-bottom: 20px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+            color: #bdc3c7;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--blanco);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--azul-principal);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #95a5a6;
+        }
+
+        .footer-bottom p {
+            margin-bottom: 8px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 968px) {
+            .certificaciones-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contacto-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .grid-servicios {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle { display: flex; }
+            
+            nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                height: 100vh;
+                width: 75%;
+                max-width: 300px;
+                background: var(--blanco);
+                flex-direction: column;
+                padding: 100px 30px 30px;
+                box-shadow: -5px 0 20px rgba(0,0,0,0.15);
+                transition: right 0.4s;
+                gap: 25px;
+                align-items: flex-start;
+            }
+
+            nav.active {
+                right: 0;
+            }
+
+            nav a::after {
+                display: none;
+            }
+
+            .hero h1 { font-size: 2.3rem; }
+            .hero h2 { font-size: 1.5rem; }
+            .hero .descripcion { font-size: 1rem; }
+
+            .logo-container img { height: 75px; }
+            .logo-text .empresa { font-size: 1.5rem; }
+            .logo-text .tagline { font-size: 0.9rem; }
+
+            .seccion-titulo h2 { font-size: 2rem; }
+
+            .whatsapp-float {
+                width: 58px;
+                height: 58px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 2rem;
+            }
+
+            .formulario {
+                padding: 30px 25px;
+            }
+
+            .nosotros-texto p {
+                text-align: left;
+            }
+
+            .card-servicio {
+                padding: 35px 25px;
+            }
+
+            .cert-item img {
+                max-height: 120px;
+            }
+
+            .cert-banner-container h3 {
+                font-size: 1.5rem;
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.9rem; }
+            .hero h2 { font-size: 1.3rem; }
+            .btn { padding: 14px 30px; font-size: 0.95rem; }
+            .logo-container img { height: 65px; }
+            .logo-text .empresa { font-size: 1.3rem; }
+            .logo-text .tagline { font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="Logo_FINAL.png" alt="Hidrovolt Soluciones - Servicios Integrales">
+                <div class="logo-text">
+                    <span class="empresa">Hidrovolt Soluciones</span>
+                    <span class="tagline">Seguridad y profesionalismo en un solo lugar</span>
+                </div>
+            </div>
+            <nav id="menu">
+                <a href="#servicios">Servicios</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>HIDROVOLT SOLUCIONES</h1>
+            <h2>Todo lo que necesitas en servicios integrales</h2>
+            <p class="descripcion">Electricidad - Bombas Hidráulicas - Habilitación de Bomberos</p>
+            <a href="https://wa.me/59899315973?text=Hola!%20Me%20interesa%20solicitar%20un%20presupuesto" class="btn btn-rojo" target="_blank">Solicitar Presupuesto Gratuito</a>
+        </div>
+    </section>
+
+    <section class="certificaciones-banner">
+        <div class="cert-banner-container">
+            <h3>Contamos con:</h3>
+            <div class="certificaciones-grid">
+                <div class="cert-item">
+                    <img src="cert_ute.png" alt="Técnico Autorizado por UTE">
+                </div>
+                <div class="cert-item">
+                    <img src="cert_ing.png" alt="Ingeniero Hidráulico Certificado">
+                </div>
+                <div class="cert-item">
+                    <img src="cert_dnb.png" alt="Técnico Registrado DNB">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion servicios" id="servicios">
+        <div class="seccion-container">
+            <div class="seccion-titulo">
+                <h2>Nuestros Servicios Especializados</h2>
+                <p>Soluciones integrales y profesionales para cada necesidad</p>
+            </div>
+            
+            <div class="grid-servicios">
+                <div class="card-servicio">
+                    <span class="icono">⚡</span>
+                    <h3>Electricidad</h3>
+                    <p class="intro">Trabajamos con técnico instalador habilitado y firma autorizada por UTE.</p>
+                    <ul>
+                        <li>Instalaciones y reformas eléctricas</li>
+                        <li>Iluminación interior y exterior</li>
+                        <li>Actualización y adecuación de tableros eléctricos</li>
+                        <li>Mantenimiento preventivo y correctivo</li>
+                        <li>Provisorio de obra</li>
+                        <li>Sistemas de domótica</li>
+                        <li>Mantenimiento mensual de locales y edificios</li>
+                        <li>Habilitación ante UTE</li>
+                    </ul>
+                </div>
+
+                <div class="card-servicio">
+                    <span class="icono">💧</span>
+                    <h3>Bombas Hidráulicas</h3>
+                    <p class="intro">Análisis técnico según fuente de agua, consumo, caudal y presión necesarias para determinar el tipo de bomba y materiales óptimos.</p>
+                    <ul>
+                        <li><strong>Bombas Sumergibles:</strong> para pozos semi surgentes, cisternas, desagote</li>
+                        <li><strong>Bombas de Superficie:</strong> presurizadoras, sistemas de riego, llenado de tanques y piscinas</li>
+                        <li>Instalación con personal capacitado</li>
+                        <li>Automatización de sistemas</li>
+                        <li>Mantenimiento y reparación</li>
+                        <li>Respaldo en ingeniería hidráulica</li>
+                    </ul>
+                </div>
+
+                <div class="card-servicio">
+                    <span class="icono">🔥</span>
+                    <h3>Habilitación de Bomberos</h3>
+                    <p class="intro">Gestión completa del proceso de habilitación ante la Dirección Nacional de Bomberos.</p>
+                    
+                    <div class="proceso-bomberos">
+                        <h4>Tu Habilitación en 4 Pasos Simples:</h4>
+                        <div class="pasos">
+                            <div class="paso">
+                                <div class="paso-numero">1</div>
+                                <div class="paso-texto">
+                                    <strong>Contacto Inicial</strong>
+                                    <p>Nos contás sobre tu local y te damos un panorama inicial sin costo.</p>
+                                </div>
+                            </div>
+                            <div class="paso">
+                                <div class="paso-numero">2</div>
+                                <div class="paso-texto">
+                                    <strong>Relevamiento y Propuesta</strong>
+                                    <p>Visitamos tu local (si es necesario) y te enviamos una propuesta detallada y transparente.</p>
+                                </div>
+                            </div>
+                            <div class="paso">
+                                <div class="paso-numero">3</div>
+                                <div class="paso-texto">
+                                    <strong>Implementación</strong>
+                                    <p>Una vez aprobada la propuesta, diseñamos el proyecto y te guiamos en la instalación de las medidas.</p>
+                                </div>
+                            </div>
+                            <div class="paso">
+                                <div class="paso-numero">4</div>
+                                <div class="paso-texto">
+                                    <strong>Trámite y Certificado</strong>
+                                    <p>Ingresamos la documentación completa en la plataforma APIA Trámites de la DNB. Tu local queda habilitado y listo para operar.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion nosotros" id="nosotros">
+        <div class="seccion-container">
+            <div class="seccion-titulo">
+                <h2>Sobre Nosotros</h2>
+                <p>Compromiso, experiencia y profesionalismo</p>
+            </div>
+
+            <div class="nosotros-content">
+                <div class="nosotros-texto">
+                    <p>Somos un emprendimiento joven y dinámico nacido en Maldonado, Uruguay, formado por técnicos especializados en cada área con más de 10 años de experiencia acumulada en el sector.</p>
+                    
+                    <p>En un mercado que exige soluciones integrales y responsables, unimos bajo un mismo sello la seguridad eléctrica, la eficiencia hidráulica y el cumplimiento normativo. Contamos con técnico instalador habilitado y firma autorizada por UTE, además de respaldo en ingeniería hidráulica, lo que nos permite realizar instalaciones de alta complejidad con total cumplimiento de las normativas legales y técnicas vigentes.</p>
+                    
+                    <p>Desde el mantenimiento de una residencia hasta la complejidad técnica de un edificio o comercio, nos movemos bajo tres pilares innegociables:</p>
+
+                    <div class="pilares">
+                        <div class="pilar">
+                            <strong>Calidad Total:</strong> Trabajamos con materiales de primera línea y nos distinguimos por la prolijidad impecable en cada ejecución. Para nosotros, un trabajo bien hecho es aquel que no se ve, pero funciona a la perfección.
+                        </div>
+
+                        <div class="pilar">
+                            <strong>Seriedad y Honestidad:</strong> Asesoramos con total transparencia, sin vender de más ni prometer lo imposible. Cumplimos con los plazos acordados y brindamos un respaldo real a largo plazo.
+                        </div>
+
+                        <div class="pilar">
+                            <strong>Respaldo Inmediato:</strong> Ofrecemos respuesta rápida ante cualquier consulta, duda o reclamo. Estamos siempre disponibles para acompañarte antes, durante y después del servicio.
+                        </div>
+                    </div>
+
+                    <p style="margin-top: 25px;">Nos actualizamos constantemente para ofrecer las tecnologías más modernas y eficientes del mercado, cuidando lo más importante: tu inversión, tu familia y tu tranquilidad.</p>
+
+                    <p><strong>Desarrollamos nuestros trabajos principalmente en Maldonado y zonas aledañas.</strong></p>
+
+                    <p style="margin-top: 20px; color: var(--azul-principal); font-weight: 600; font-size: 1.05rem;">No solo instalamos sistemas: generamos confianza y protegemos lo que más valoras, con profesionalismo y compromiso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion contacto" id="contacto">
+        <div class="seccion-container">
+            <div class="seccion-titulo">
+                <h2>Información de Contacto</h2>
+                <p>¿Necesitas un presupuesto? Completa el formulario o contáctanos directamente</p>
+            </div>
+            
+            <div class="contacto-grid">
+                <div class="info-contacto">
+                    <h3>Datos de Contacto</h3>
+                    
+                    <div class="contacto-item">
+                        <div class="icono">📱</div>
+                        <div class="info">
+                            <strong>WhatsApp / Celular</strong>
+                            <a href="https://wa.me/59899315973" target="_blank">099 315 973</a>
+                            <br>
+                            <a href="tel:+59899315973" class="btn-llamar">📞 Llamar Ahora</a>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="icono">✉️</div>
+                        <div class="info">
+                            <strong>Email</strong>
+                            <a href="mailto:kaulichjuan@gmail.com">kaulichjuan@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="icono">📸</div>
+                        <div class="info">
+                            <strong>Instagram</strong>
+                            <a href="https://instagram.com/kaulichjuan" target="_blank">@kaulichjuan</a>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="icono">📍</div>
+                        <div class="info">
+                            <strong>Ubicación</strong>
+                            Maldonado y zonas aledañas, Uruguay
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formulario">
+                    <h3>Solicita tu Consulta Gratuita</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 099 123 456" pattern="[0-9\s\-\+\(\)]+">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servicio">Servicio de Interés *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="Electricidad">Electricidad</option>
+                                <option value="Bombas Hidráulicas">Bombas Hidráulicas</option>
+                                <option value="Habilitación Bomberos">Habilitación de Bomberos</option>
+                                <option value="Consulta General">Consulta General</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos sobre tu proyecto o necesidad..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-azul">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Hidrovolt Soluciones</h3>
+                <p>Empresa especializada en servicios integrales de electricidad, hidráulica y habilitaciones de bomberos en Maldonado, Uruguay.</p>
+                <p>Comprometidos con la calidad, seguridad y satisfacción de nuestros clientes. Generamos confianza y protegemos lo que más valoras.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/59899315973" target="_blank" title="WhatsApp">💬</a>
+                    <a href="https://instagram.com/kaulichjuan" target="_blank" title="Instagram">📸</a>
+                    <a href="mailto:kaulichjuan@gmail.com" title="Email">✉️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="#servicios">⚡ Electricidad</a></li>
+                    <li><a href="#servicios">💧 Bombas Hidráulicas</a></li>
+                    <li><a href="#servicios">🔥 Habilitación Bomberos</a></li>
+                    <li><a href="#contacto">📋 Presupuesto Gratuito</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📱 099 315 973</li>
+                    <li>✉️ kaulichjuan@gmail.com</li>
+                    <li>📸 @kaulichjuan</li>
+                    <li>📍 Maldonado, Uruguay</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hidrovolt Soluciones. Todos los derechos reservados.</p>
+            <p>Diseñado con dedicación para servir a la comunidad de Maldonado</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/59899315973?text=Hola!%20Quisiera%20información%20sobre%20sus%20servicios" class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+        <span style="position: relative; z-index: 1;">💬</span>
+    </a>
+
+    <script>
+        // Menú móvil
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('active');
+        }
+
+        // Cerrar menú al hacer click en un enlace
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu').classList.remove('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Formulario de contacto - envía a WhatsApp
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const servicio = document.getElementById('servicio').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            const textoWhatsApp = `Hola! Mi nombre es *${nombre}*.%0A%0A` +
+                                 `📱 *Teléfono:* ${telefono}%0A` +
+                                 `🔧 *Servicio de interés:* ${servicio}%0A%0A` +
+                                 `*Mensaje:*%0A${mensaje}`;
+            
+            window.open(`https://wa.me/59899315973?text=${textoWhatsApp}`, '_blank');
+            
+            // Limpiar formulario después de enviar
+            this.reset();
+        });
+
+        // Animación suave al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -80px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplicar animación a las tarjetas
+        document.querySelectorAll('.card-servicio, .cert-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Cerrar menú móvil al hacer click fuera
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('menu');
+            const toggle = document.querySelector('.menu-toggle');
+            
+            if (menu.classList.contains('active') && 
+                !menu.contains(event.target) && 
+                !toggle.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    </script>
+
+</body>
+</html>
